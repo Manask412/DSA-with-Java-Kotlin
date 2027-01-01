@@ -1,7 +1,7 @@
 # Arrays
 
 - [x] 1. Two Sum
-- [ ] 121. Best Time to Buy and Sell Stock
+- [x] 121. Best Time to Buy and Sell Stock
 - [ ] 88. Merge Sorted Array
 - [ ] 189. Rotate Array
 - [ ] 53. Maximum Subarray

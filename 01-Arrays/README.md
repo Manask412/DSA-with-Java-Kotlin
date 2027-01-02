@@ -2,7 +2,7 @@
 
 - [x] 1. Two Sum
 - [x] 121. Best Time to Buy and Sell Stock
-- [ ] 88. Merge Sorted Array
+- [x] 88. Merge Sorted Array
 - [ ] 189. Rotate Array
 - [ ] 53. Maximum Subarray
 - [ ] 238. Product of Array Except Self
